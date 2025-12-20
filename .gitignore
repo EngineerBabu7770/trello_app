@@ -41,5 +41,10 @@ app-example
 # generated native folders
 /ios
 /android
+
+
+./commits.txt
+commits.txt
+/commits.txt
 .env
 !.env.sample
